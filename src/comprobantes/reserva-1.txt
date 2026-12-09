@@ -1,0 +1,7 @@
+COMPROBANTE DE RESERVA #1
+Cliente: Ana Vargas
+Sala: Sala Pequena
+Fecha: 08/12/2026 de 9:00 por 3 horas
+Subtotal: 56100,00
+Impuesto: 7293,00
+TOTAL: 63393,00
